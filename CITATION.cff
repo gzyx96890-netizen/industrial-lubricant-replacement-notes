@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If these screening notes support your work, cite this repository."
+title: "Industrial Lubricant Replacement Notes"
+type: other
+authors:
+  - name: "LubeAxis Research"
+repository-code: "https://github.com/gzyx96890-netizen/industrial-lubricant-replacement-notes"
+url: "https://lubeaxis.com/"
+date-released: 2026-07-12
+license: CC-BY-4.0
+keywords:
+  - industrial lubrication
+  - lubricant replacement
+  - maintenance engineering
+  - tribology
+  - technical screening
+
